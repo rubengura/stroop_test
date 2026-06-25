@@ -1,0 +1,128 @@
+.landing {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.landing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 40px;
+}
+
+.landing-header h1 {
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.landing-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.info-section {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.info-section h2 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.info-section h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.info-section p {
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.info-section ul {
+  list-style-position: inside;
+  line-height: 2;
+  color: #555;
+}
+
+.controls-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.controls-info p {
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.cta-section {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.btn-large {
+  font-size: 1.5rem;
+  padding: 20px 60px;
+}
+
+.cta-note {
+  margin-top: 20px;
+  color: #666;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: inherit;
+  padding: 0 5px;
+}
+
+.link-button:hover {
+  color: #0056b3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .landing-header h1 {
+    color: #fff;
+  }
+
+  .info-section {
+    background: #333;
+  }
+
+  .info-section h2 {
+    color: #4da3ff;
+  }
+
+  .info-section h3,
+  .info-section p,
+  .info-section ul {
+    color: #ddd;
+  }
+
+  .controls-info p {
+    background: #242424;
+    border-color: #444;
+  }
+}
